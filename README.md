@@ -35,7 +35,7 @@ Rules:
 
 Three families, all on Google Fonts:
 
-- **Rubik 800, uppercase** for headlines, card titles and every number that matters: countdown digits, ELO, ranks, stats, date tiles.
+- **Saira 800, uppercase** (squared, wide letterforms) for headlines, card titles and every number that matters: countdown digits, ELO, ranks, stats, date tiles.
 - **Barlow Condensed 700, uppercase** for buttons, nav, filter pills, status chips, eyebrows and tile units.
 - **Barlow** for body copy and meta rows.
 
@@ -48,10 +48,14 @@ Mobile first. Phone: 16px margins (`space-4`), one column, a bottom tab bar (Hom
 The main object of the app: a white card with a soft shadow on the grey page. From top to bottom:
 
 1. **Banner**, 16:9, uploaded by the organiser. Top-left the status chip (red: registration open; white with red dot: live; dark: coming soon; white: finished, and the banner turns greyscale). Top-right the entry fee. Bottom-right the game type badge.
-2. **Date tile** overlapping the banner's bottom edge: near-black, 2px white border and a shadow, Rubik date or range over the month and year.
+2. **Date tile** overlapping the banner's bottom edge: near-black, 2px white border and a shadow, Saira date or range over the month and year.
 3. Title (uppercase) and location.
 4. **State panel**, one per stage: registration open (countdown to close on a grey panel); last call (red-tinted panel, red tiles, "2 spots left"); coming soon (dashed panel, countdown to registration opening); live (near-black "Now playing" panel with stage, round and next-round countdown); finished (champion row).
 5. Footer: places bar and Register; or players and Watch live; or seats and Notify me; or View results.
+
+## Countdown
+
+On dark sections the countdown is a frosted-glass card: a white 9% → 3% gradient over the dark ground, a 1px white 14% border and a soft shadow. Inside are four tiles (days, hours, minutes, seconds) on white 7% with a white 12% border and a 12px radius; digits are Saira 800 in white, units Barlow Condensed in `ink-muted`. Under the tiles go places registered with a red bar on white 12% (only when places are limited), then "N places left · N joined today" with a flame icon. A level restriction shows as "Open to" pills, filled in the level colour for allowed levels and struck through for the rest.
 
 ## Shape
 

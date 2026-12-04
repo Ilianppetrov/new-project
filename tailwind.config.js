@@ -28,7 +28,7 @@ module.exports = {
       },
       "fontFamily": {
         "display": [
-          "Rubik",
+          "Saira",
           "system-ui",
           "sans-serif"
         ],
@@ -50,7 +50,8 @@ module.exports = {
         "pill": "999px"
       },
       "boxShadow": {
-        "card": "0 1px 2px rgba(0,0,0,0.05), 0 10px 28px rgba(0,0,0,0.07)"
+        "card": "0 1px 2px rgba(0,0,0,0.05), 0 10px 28px rgba(0,0,0,0.07)",
+        "raised": "0 2px 4px rgba(0,0,0,0.06), 0 24px 60px rgba(0,0,0,0.18)"
       }
     }
   }
