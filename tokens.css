@@ -1,7 +1,7 @@
 /* My Backgammon Tour — design tokens (generated from tokens.json) */
 @import url('https://fonts.googleapis.com/css2?family=Saira:wght@700;800&family=Barlow:wght@400;500;600;700&family=Barlow+Condensed:wght@600;700&display=swap');
 
-/* App surfaces (light). Wrap the header, hero / page-title band, admin sidebar and footer in .theme-dark */
+/* App surfaces (light). Wrap the header, hero / page-title band, admin sidebar and footer in .theme-dark, [data-theme="dark"] */
 :root {
   --bg: #ededed; /* Page ground. Everything sits on this. */
   --surface: #ffffff; /* Cards, tournament cards, list rows, the mobile tab bar. Sits on bg. */
@@ -44,7 +44,7 @@
   --shadow-raised: 0 2px 4px rgba(0,0,0,0.06), 0 24px 60px rgba(0,0,0,0.18);
 }
 
-.theme-dark {
+.theme-dark, [data-theme="dark"] {
   --bg: #0b0b0b;
   --surface: #161616;
   --surface-raised: #222222;

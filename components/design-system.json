@@ -1,0 +1,219 @@
+{
+ "v": 3,
+ "assetGroups": {
+  "Logos": {
+   "name": "Logos",
+   "tile": "l",
+   "order": [
+    "my-backgammon-tour.svg"
+   ],
+   "files": {
+    "my-backgammon-tour.svg": {
+     "name": "my-backgammon-tour.svg",
+     "blob": "b6baa486a221dbb38bd4dcc8b278762c",
+     "size": 46567,
+     "type": "image/svg+xml"
+    }
+   }
+  },
+  "Avatars": {
+   "name": "Avatars",
+   "tile": "s",
+   "order": [
+    "a00.svg",
+    "a01.svg",
+    "a02.svg",
+    "a03.svg",
+    "a04.svg",
+    "a05.svg",
+    "a06.svg",
+    "a07.svg",
+    "a08.svg",
+    "a09.svg",
+    "a10.svg",
+    "a11.svg",
+    "a12.svg",
+    "a13.svg",
+    "a14.svg",
+    "a15.svg",
+    "a16.svg",
+    "a17.svg",
+    "a18.svg",
+    "a19.svg",
+    "a20.svg",
+    "a21.svg",
+    "a22.svg",
+    "a23.svg"
+   ],
+   "files": {
+    "a00.svg": {
+     "name": "a00.svg",
+     "blob": "7264d59e4a18de36aad80a7dc66f6114",
+     "size": 469,
+     "type": "image/svg+xml"
+    },
+    "a01.svg": {
+     "name": "a01.svg",
+     "blob": "72f21a4947eb68a6eaee13f94bcdc967",
+     "size": 520,
+     "type": "image/svg+xml"
+    },
+    "a02.svg": {
+     "name": "a02.svg",
+     "blob": "ce3edf864a30f5a27e37864060068ad3",
+     "size": 573,
+     "type": "image/svg+xml"
+    },
+    "a03.svg": {
+     "name": "a03.svg",
+     "blob": "e51006a4689f30c2c0d43b5f4320fde2",
+     "size": 625,
+     "type": "image/svg+xml"
+    },
+    "a04.svg": {
+     "name": "a04.svg",
+     "blob": "42c71a4c5abc6d187bf8da76e075863f",
+     "size": 678,
+     "type": "image/svg+xml"
+    },
+    "a05.svg": {
+     "name": "a05.svg",
+     "blob": "ec528c624bcb68dd919cee4d4336c9bd",
+     "size": 728,
+     "type": "image/svg+xml"
+    },
+    "a06.svg": {
+     "name": "a06.svg",
+     "blob": "52ace97a6bd38868b6edbe89279c8b86",
+     "size": 651,
+     "type": "image/svg+xml"
+    },
+    "a07.svg": {
+     "name": "a07.svg",
+     "blob": "3edda5d2c99be846a076309479360bda",
+     "size": 651,
+     "type": "image/svg+xml"
+    },
+    "a08.svg": {
+     "name": "a08.svg",
+     "blob": "74d4f7e273fbd8095062879876338795",
+     "size": 651,
+     "type": "image/svg+xml"
+    },
+    "a09.svg": {
+     "name": "a09.svg",
+     "blob": "674a1311aa4f9f5c2b45bbb52f05eec6",
+     "size": 652,
+     "type": "image/svg+xml"
+    },
+    "a10.svg": {
+     "name": "a10.svg",
+     "blob": "c998983ded15e74faf1941a5d7466e39",
+     "size": 652,
+     "type": "image/svg+xml"
+    },
+    "a11.svg": {
+     "name": "a11.svg",
+     "blob": "01efdea761688d90584993a6cfa7803f",
+     "size": 652,
+     "type": "image/svg+xml"
+    },
+    "a12.svg": {
+     "name": "a12.svg",
+     "blob": "8433ec70393b35bf4d51f40455109d64",
+     "size": 1012,
+     "type": "image/svg+xml"
+    },
+    "a13.svg": {
+     "name": "a13.svg",
+     "blob": "76f7abe8119fd2bf71005ddfc8382f58",
+     "size": 1012,
+     "type": "image/svg+xml"
+    },
+    "a14.svg": {
+     "name": "a14.svg",
+     "blob": "54cbb33e805e61062360aac5981c84d3",
+     "size": 1012,
+     "type": "image/svg+xml"
+    },
+    "a15.svg": {
+     "name": "a15.svg",
+     "blob": "05fd21554c95e48bc02c281acd3197ef",
+     "size": 1012,
+     "type": "image/svg+xml"
+    },
+    "a16.svg": {
+     "name": "a16.svg",
+     "blob": "900945f9e5ea9735f41307feb9386e2c",
+     "size": 899,
+     "type": "image/svg+xml"
+    },
+    "a17.svg": {
+     "name": "a17.svg",
+     "blob": "2e0514c4a656c01af099ef762332b5e4",
+     "size": 899,
+     "type": "image/svg+xml"
+    },
+    "a18.svg": {
+     "name": "a18.svg",
+     "blob": "726fde94f983b74156d3c1eee6491f6e",
+     "size": 980,
+     "type": "image/svg+xml"
+    },
+    "a19.svg": {
+     "name": "a19.svg",
+     "blob": "096a8d8b934e7401db52856b35a7b0ed",
+     "size": 980,
+     "type": "image/svg+xml"
+    },
+    "a20.svg": {
+     "name": "a20.svg",
+     "blob": "7befa44531c608845fc66e24d5c2fab1",
+     "size": 313,
+     "type": "image/svg+xml"
+    },
+    "a21.svg": {
+     "name": "a21.svg",
+     "blob": "7871c9fc24ab828e28c7eb7cc807bae1",
+     "size": 443,
+     "type": "image/svg+xml"
+    },
+    "a22.svg": {
+     "name": "a22.svg",
+     "blob": "a961126ea0f7775497c5d6d52edbef80",
+     "size": 367,
+     "type": "image/svg+xml"
+    },
+    "a23.svg": {
+     "name": "a23.svg",
+     "blob": "12c9698a04d96423f0a5762de9f2a46c",
+     "size": 312,
+     "type": "image/svg+xml"
+    }
+   }
+  }
+ },
+ "blobs": {},
+ "createdOnFiles": {
+  "at": "2026-12-02T08:58:00Z",
+  "v": 1
+ },
+ "docs": {
+  "sections": []
+ },
+ "groups": [
+  "Logos",
+  "Avatars"
+ ],
+ "lastChange": {
+  "by": "Claude",
+  "at": "2026-12-22T16:36:48Z",
+  "via": "Claude",
+  "note": "Added 27 shadcn/Radix-based component designs (bundle.css, previews, guidelines), the shadcn theme guide and the Avatars asset group."
+ },
+ "layout": "files",
+ "libraries": [],
+ "namespace": "MyBackgammonTour",
+ "sections": {},
+ "title": "My Backgammon Tour"
+}

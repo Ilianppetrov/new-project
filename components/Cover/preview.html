@@ -1,0 +1,40 @@
+<!-- @dsCard height=320 -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400&display=swap" rel="stylesheet">
+<style>
+html,body{margin:0}
+.cover{position:relative;width:960px;height:320px;overflow:hidden;background:var(--bg)}
+svg{position:absolute;inset:0}
+.b{rx:var(--radius-lg)}
+.accent{fill:var(--accent)}.ink{fill:var(--ink)}.grey{fill:var(--ink-muted)}.ground{fill:var(--bg)}
+.text{position:absolute;left:48px;right:48px;bottom:32px}
+.name{margin:0;font-family:var(--font-display);font-weight:600;font-size:64px;line-height:.95;letter-spacing:-.02em;color:var(--ink);white-space:nowrap}
+.tag{margin:16px 0 0;font-family:var(--font-sans);font-size:14px;line-height:20px;color:var(--ink-muted)}
+</style>
+<link rel="stylesheet" href="../../tokens.css">
+<link rel="stylesheet" href="../bundle.css">
+</head>
+<body>
+<div class="cover">
+<svg width="960" height="320" viewBox="0 0 960 320" aria-hidden="true">
+<!-- blocks: accent 432x128, ink 232x128, ink-muted 152x128, accent 136x128 (bleeds right)
+     arrangement: top-band skeleton (the name is too wide for the 440px zone): a strip of unequal bands bleeding off the top, space-2 (8px) gaps
+     pattern: literal motif row - the points of the board in the logo, cut out of the red and grey bands in the ground colour, in accent on the ink band
+     scales: space-2 gaps, space-12 (48px) point pitch, radius-lg corners -->
+<rect class="b accent" x="-16" y="-16" width="432" height="128"/>
+<rect class="b ink" x="424" y="-16" width="232" height="128"/>
+<rect class="b grey" x="664" y="-16" width="152" height="128"/>
+<rect class="b accent" x="824" y="-16" width="152" height="128"/>
+<path class="ground" d="M24 0h48l-24 88zM120 0h48l-24 88zM216 0h48l-24 88zM312 0h48l-24 88zM692 0h48l-24 88zM740 0h48l-24 88z"/>
+<path class="accent" d="M444 0h48l-24 88zM540 0h48l-24 88z"/>
+</svg>
+<div class="text">
+<h1 class="name">My Backgammon Tour</h1>
+<p class="tag">Backgammon tournaments, ranked by ELO.</p>
+</div>
+</div>
+</body>
+</html>

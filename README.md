@@ -4,7 +4,7 @@ Backgammon tournaments, ranked by ELO. Players enter tournaments, play matches, 
 
 ## Logo
 
-One mark: the board with the "My Backgammon Tour" lettering, ribbon and dice (`assets/Logos/my-backgammon-tour.svg`, taken unchanged from the supplied logo PDF). It carries its own white and black outlines, so it sits directly on `bg` in both themes. Use it whole, never recoloured, redrawn or cropped; 44px tall in the phone header, 56px on desktop, and never below 40px, where the lettering stops being readable. Where the logo will not fit, write the name in plain text.
+One mark: the board with the "My Backgammon Tour" lettering, ribbon and dice (`assets/logo.svg`, taken unchanged from the supplied logo PDF). It carries its own white and black outlines, so it sits directly on `bg` in both themes. Use it whole, never recoloured, redrawn or cropped; 44px tall in the phone header, 56px on desktop, and never below 40px, where the lettering stops being readable. Where the logo will not fit, write the name in plain text.
 
 ## What the product is
 
@@ -64,3 +64,14 @@ On dark sections the countdown is a frosted-glass card: a white 9% → 3% gradie
 ## Iconography
 
 Simple 1.5px stroke icons, drawn inline, in the colour of the text beside them. No icon set is installed yet.
+
+## Components
+
+The components follow shadcn/ui (Radix UI) one to one, styled with these tokens: see the **shadcn/ui setup** section for the `globals.css` mapping, and each component's guidelines for the Radix parts, variants, states and a Tailwind recipe.
+
+- **Actions & forms:** Button, Input, Textarea, Select, Checkbox, RadioGroup, Switch, ToggleGroup.
+- **Navigation:** Tabs, Breadcrumb, Pagination.
+- **Status & data:** Badge, GameTypeBadge, LevelBadge, Avatar, Progress, Countdown, Card, Table, Skeleton.
+- **Feedback & overlays:** Alert, Toast (Sonner), Tooltip, DropdownMenu, AlertDialog (confirmations), Dialog, Sheet.
+
+GameTypeBadge, LevelBadge and Countdown are tour additions, built from the same parts. Buttons, labels, badges and tabs are Barlow Condensed 700 uppercase; titles in cards and dialogs are Saira 800 uppercase; one red (`default`) button per view.

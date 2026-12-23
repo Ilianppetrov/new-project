@@ -30,7 +30,7 @@ h1,h2,h3{text-transform:uppercase}
 <div style="display: flex; flex-direction: column; gap: 10px"><sc-for list="{{ rows }}" as="u" hint-placeholder-count="12">
 <a href="AdminUserMobile.html" class="urow" style="display: flex; flex-direction: column; gap: 12px; padding: 14px; background: var(--surface); border: 1px solid var(--border); border-radius: 14px; box-shadow: 0 1px 2px rgba(0,0,0,0.05), 0 8px 22px rgba(0,0,0,0.06)">
 <div style="display: flex; align-items: center; gap: 12px">
-<span style="flex: 0 0 auto; display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; border-radius: 999px; background: {{ u.avBg }}; color: {{ u.avFg }}; font-size: 15px; font-weight: 700">{{ u.ini }}</span>
+<img src="{{ u.av }}" alt="" style="flex: 0 0 auto; display: block; width: 44px; height: 44px; border-radius: 999px">
 <span style="flex-grow: 1; min-width: 0; display: flex; flex-direction: column"><span style="font-size: 16px; font-weight: 600">{{ u.name }}</span><span style="font-size: 13px; color: var(--ink-muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap">@{{ u.nick }} · {{ u.nat }}</span></span>
 <span style="display: flex; color: var(--ink-subtle)"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg></span>
 </div>
@@ -47,25 +47,26 @@ renderVals() {
 const st = this.state || {};
 const tab = st.tab || 'All';
 const U = [
-['NP', 'Nikos Papadakis', 'nikos.p@mail.gr', 'Greece', 'Athens Tavli Club', 'Admin', 'Active', '2,184', '1,902', 1, 9, '2 min ago', 'Mar 2019', 48, 162, '64%'],
-['DP', 'Dimitar Petrov', 'd.petrov@abv.bg', 'Bulgaria', 'Club Tavla Sofia', 'Organizer', 'Active', '1,842', '1,988', 14, 2, '1 h ago', 'Mar 2021', 34, 98, '61%'],
-['EM', 'Elena Marković', 'elena.m@gmail.com', 'Serbia', 'Belgrade Backgammon', 'Player', 'Active', '2,131', '1,876', 2, 12, '3 h ago', 'Jan 2020', 41, 140, '63%'],
-['MY', 'Murat Yılmaz', 'murat.yilmaz@mail.com', 'Türkiye', 'Istanbul Tavla Evi', 'Organizer', 'Active', '2,097', '1,811', 3, 18, 'Yesterday', 'Jun 2018', 52, 171, '60%'],
-['SR', 'Sofia Rossi', 'sofia.rossi@libero.it', 'Italy', '—', 'Player', 'Active', '2,040', '2,040', 4, 1, 'Yesterday', 'Sep 2022', 22, 81, '62%'],
+['NP', 'Nikos Papadakis', 'nikos.p@mail.gr', 'Greece', 'Athens Tavli Club', 'Admin', 'Active', '2,012', '1,951', 1, 3, '2 min ago', 'Mar 2019', 48, 162, '64%'],
+['DP', 'Dimitar Petrov', 'd.petrov@abv.bg', 'Bulgaria', 'Club Tavla Sofia', 'Organizer', 'Active', '1,842', '1,676', 14, 27, '1 h ago', 'Mar 2021', 34, 98, '61%'],
+['EM', 'Elena Marković', 'elena.m@gmail.com', 'Serbia', 'Belgrade Backgammon', 'Player', 'Active', '1,968', '1,915', 2, 5, '3 h ago', 'Jan 2020', 41, 140, '63%'],
+['MY', 'Murat Yılmaz', 'murat.yilmaz@mail.com', 'Türkiye', 'Istanbul Tavla Evi', 'Organizer', 'Active', '1,951', '1,968', 3, 2, 'Yesterday', 'Jun 2018', 52, 171, '60%'],
+['SR', 'Sofia Rossi', 'sofia.rossi@libero.it', 'Italy', '—', 'Player', 'Active', '1,934', '1,850', 4, 10, 'Yesterday', 'Sep 2022', 22, 81, '62%'],
 ['IG', 'Ivan Georgiev', 'ivan.g@gmail.com', 'Bulgaria', 'Plovdiv Tavla House', 'Player', 'Pending', '—', '—', '—', '—', 'Never', 'Dec 2026', 0, 0, '—'],
 ['AK', 'Anna Kovač', 'anna.kovac@net.hr', 'Croatia', 'Zagreb BG Club', 'Player', 'Active', '1,880', '1,744', 9, 24, '2 days ago', 'Feb 2023', 19, 66, '55%'],
 ['TS', 'Teodor Stanev', 't.stanev@abv.bg', 'Bulgaria', 'Club Tavla Sofia', 'Player', 'Suspended', '1,612', '1,598', 41, 37, '3 weeks ago', 'Apr 2022', 12, 40, '48%'],
-['PN', 'Pavel Novak', 'pavel.novak@seznam.cz', 'Czechia', '—', 'Player', 'Active', '1,921', '1,702', 7, 29, '4 days ago', 'Nov 2021', 27, 102, '57%'],
-['LH', 'Luka Horvat', 'luka.h@gmail.com', 'Croatia', 'Zagreb BG Club', 'Player', 'Pending', '—', '—', '—', '—', 'Never', 'Dec 2026', 0, 0, '—'],
-['MA', 'Maria Antoniou', 'maria.a@cytanet.com.cy', 'Cyprus', 'Limassol Tavli', 'Organizer', 'Active', '1,954', '1,820', 6, 16, '5 h ago', 'May 2020', 30, 115, '58%'],
+['PN', 'Pavel Novák', 'pavel.novak@seznam.cz', 'Czechia', '—', 'Player', 'Active', '1,881', '1,826', 7, 12, '4 days ago', 'Nov 2021', 27, 102, '57%'],
+['MB', 'Marin Babić', 'marin.b@gmail.com', 'Croatia', 'Zagreb BG Club', 'Player', 'Pending', '—', '—', '—', '—', 'Never', 'Dec 2026', 0, 0, '—'],
+['MA', 'Maria Antoniou', 'maria.a@cytanet.com.cy', 'Cyprus', 'Limassol Tavli', 'Organizer', 'Active', '1,893', '1,888', 6, 7, '5 h ago', 'May 2020', 30, 115, '58%'],
 ['KD', 'Kalin Dimov', 'kalin.dimov@abv.bg', 'Bulgaria', 'Varna Sea Club', 'Player', 'Active', '1,736', '1,655', 22, 31, '1 week ago', 'Aug 2023', 14, 52, '52%']
 ];
 const AV = [['#0b0a0a', '#ffffff'], ['#c30f0f', '#ffffff'], ['#d9d9d9', '#0b0b0b'], ['#636363', '#ffffff']];
 const RS = { Admin: ['#0b0a0a', '#ffffff', '#0b0a0a'], Organizer: ['rgba(195,15,15,0.08)', 'var(--accent-ink)', 'rgba(195,15,15,0.4)'], Player: ['var(--raised)', 'var(--ink-muted)', 'var(--border)'] };
 const SS = { Active: ['rgba(28,117,80,0.1)', 'var(--success)'], Pending: ['rgba(138,75,0,0.1)', 'var(--warning)'], Suspended: ['rgba(163,12,12,0.1)', 'var(--danger)'] };
 const NAT = { Greece: 'Greek', Bulgaria: 'Bulgarian', Serbia: 'Serbian', 'Türkiye': 'Turkish', Italy: 'Italian', Croatia: 'Croatian', Czechia: 'Czech', Cyprus: 'Cypriot' };
-const NICK = ['Papadakis', 'DoubleDimo', 'ElenaM', 'TavlaMurat', 'Sofia_R', 'ivang', 'AnnaK', 'Teo', 'PavelN', 'lukah', 'MariaA', 'KalinD'];
-const users = U.map((u, i) => ({ id: i, ini: u[0], name: u[1], email: u[2], nat: NAT[u[3]], nick: NICK[i], role: u[5], status: u[6], classic: u[7], sport: u[8], last: u[11],
+const NICK = ['Nikopip', 'DoubleDimo', 'ElenaCube', 'TavlaMurat', 'PrimeSofia', 'ivang', 'AnnaK', 'Teo', 'PipCount', 'marinb', 'MariaGammon', 'KalinD'];
+const AVS = ["../assets/avatars/04-die-four.svg", "../assets/avatars/23-flame.svg", "../assets/avatars/11-cube-32.svg", "../assets/avatars/18-grey-points.svg", "../assets/avatars/01-die-one.svg", "../assets/avatars/06-die-six.svg", "../assets/avatars/10-cube-16.svg", "../assets/avatars/12-cube-64.svg", "../assets/avatars/22-trophy.svg", "../assets/avatars/12-cube-64.svg", "../assets/avatars/15-mixed-stack.svg", "../assets/avatars/16-red-stack.svg"];
+const users = U.map((u, i) => ({ id: i, av: AVS[i], ini: u[0], name: u[1], email: u[2], nat: NAT[u[3]], nick: NICK[i], role: u[5], status: u[6], classic: u[7], sport: u[8], last: u[11],
 avBg: AV[i % 4][0], avFg: AV[i % 4][1], roleBg: RS[u[5]][0], roleFg: RS[u[5]][1], roleBd: RS[u[5]][2], stBg: SS[u[6]][0], stFg: SS[u[6]][1] }));
 const rows = users.filter((u) => tab === 'All' || u.status === tab);
 const tabs = ['All', 'Active', 'Pending', 'Suspended'].map((id) => { const on = id === tab; return { id: id, label: id, count: id === 'All' ? users.length : users.filter((u) => u.status === id).length, pick: () => this.setState({ tab: id }),
